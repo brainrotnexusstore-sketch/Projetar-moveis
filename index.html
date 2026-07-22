@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teixeira Móveis Especiais - Vinhedo SP</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        title: ['Cinzel', 'serif'],
+                        body: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        gold: {
+                            400: '#e5c158',
+                            500: '#c69c3a',
+                            600: '#a37b28',
+                        },
+                        wood: {
+                            900: '#1a1412',
+                            800: '#2a211d',
+                            700: '#3d302a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Smooth Reveal Animations on Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Subtle Glow and Shimmer Effects */
+        .gold-glow {
+            box-shadow: 0 0 25px -5px rgba(198, 156, 58, 0.3);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0c0a09;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3d302a;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #c69c3a;
+        }
+    </style>
+</head>
+<body class="bg-stone-950 text-stone-100 font-body min-h-screen py-6 sm:py-12 px-3 sm:px-6 flex flex-col items-center justify-center selection:bg-gold-500 selection:text-stone-950">
+
+    <!-- Main Poster Area -->
+    <div id="poster" class="poster-container bg-stone-950 text-stone-100 w-full max-w-[900px] rounded-3xl shadow-2xl border border-stone-800 overflow-hidden relative transition-all duration-300 my-auto gold-glow">
+        
+        <!-- Top Decorative Gold Gradient Accent -->
+        <div class="h-3 bg-gradient-to-r from-gold-600 via-gold-400 to-gold-600"></div>
+
+        <!-- Inner Content Padding -->
+        <div class="p-6 sm:p-12 flex flex-col justify-between min-h-[1100px] relative z-10 space-y-8">
+
+            <!-- Top Header & Logo Area -->
+            <div class="text-center space-y-4 reveal">
+                <div class="inline-flex items-center justify-center w-20 h-20 rounded-full bg-stone-900 border border-gold-500/50 text-gold-400 mb-2 shadow-xl hover:scale-105 transition-transform duration-300">
+                    <i class="fa-solid fa-couch text-3xl"></i>
+                </div>
+                
+                <div>
+                    <span class="text-gold-400 text-xs sm:text-sm font-semibold uppercase tracking-[0.35em] block mb-2">
+                        Alta Marcenaria & Móveis Especiais
+                    </span>
+                    <h1 class="font-title text-4xl sm:text-6xl font-black tracking-wider text-stone-100 uppercase">
+                        TEIXEIRA
+                    </h1>
+                    <div class="flex items-center justify-center gap-4 my-3">
+                        <div class="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent via-gold-500/60 to-gold-500"></div>
+                        <span class="font-title text-lg sm:text-xl text-gold-400 font-semibold uppercase tracking-widest">
+                            Móveis Especiais
+                        </span>
+                        <div class="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent via-gold-500/60 to-gold-500"></div>
+                    </div>
+                </div>
+
+                <p class="text-stone-300 italic text-sm sm:text-base max-w-xl mx-auto font-light leading-relaxed">
+                    "Criando peças exclusivas e ambientes refinados com design autoral, alta durabilidade e acabamento impecável."
+                </p>
+            </div>
+
+            <!-- Photo Showcase Grid -->
+            <div class="my-2 reveal">
+                <div class="flex items-center justify-between mb-4 px-1">
+                    <span class="text-xs sm:text-sm uppercase tracking-widest text-gold-400 font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-gem text-gold-500"></i> Galeria de Projetos & Peças Exclusivas
+                    </span>
+                    <span class="text-xs text-stone-400">Design & Sofisticação</span>
+                </div>
+
+                <!-- 5-Photo Layout Grid -->
+                <div class="grid grid-cols-12 gap-3 sm:gap-4">
+                    <!-- Big Hero Image 1: Dining Table -->
+                    <div class="col-span-12 sm:col-span-7 relative group rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 h-64 sm:h-72 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=1000&q=80" alt="Mesa de Jantar Redonda em Madeira Sob Medida" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/20 to-transparent"></div>
+                        <span class="absolute bottom-3.5 left-3.5 bg-stone-950/80 text-gold-400 border border-gold-500/40 text-xs font-semibold px-3 py-1.5 rounded-lg backdrop-blur-md shadow-md">
+                            Salas de Jantar Sob Medida
+                        </span>
+                    </div>
+
+                    <!-- Side Image 2: Painel Amadeirado LED -->
+                    <div class="col-span-12 sm:col-span-5 relative group rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 h-64 sm:h-72 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Painel de Madeira Ripada com Iluminação LED" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/90 via-stone-950/20 to-transparent"></div>
+                        <span class="absolute bottom-3.5 left-3.5 bg-stone-950/80 text-gold-400 border border-gold-500/40 text-xs font-semibold px-3 py-1.5 rounded-lg backdrop-blur-md shadow-md">
+                            Painéis Amadeirados & LED
+                        </span>
+                    </div>
+
+                    <!-- Bottom Grid 3: Marcenaria Fina -->
+                    <div class="col-span-12 sm:col-span-4 relative group rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 h-44 sm:h-48 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=600&q=80" alt="Mesa de Madeira Nobre Marcenaria Fina" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 text-xs text-stone-200 font-semibold bg-stone-950/60 px-2.5 py-1 rounded-md backdrop-blur-sm">
+                            Marcenaria Fina
+                        </span>
+                    </div>
+
+                    <!-- Bottom Grid 4: Estofados & Poltronas -->
+                    <div class="col-span-12 sm:col-span-4 relative group rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 h-44 sm:h-48 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=600&q=80" alt="Poltrona Confortável Design de Interiores" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 text-xs text-stone-200 font-semibold bg-stone-950/60 px-2.5 py-1 rounded-md backdrop-blur-sm">
+                            Estofados & Poltronas
+                        </span>
+                    </div>
+
+                    <!-- Bottom Grid 5: Projetos Integrados -->
+                    <div class="col-span-12 sm:col-span-4 relative group rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 h-44 sm:h-48 shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Ambiente Planejado Integrado Luxo" class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-transparent to-transparent"></div>
+                        <span class="absolute bottom-3 left-3 text-xs text-stone-200 font-semibold bg-stone-950/60 px-2.5 py-1 rounded-md backdrop-blur-sm">
+                            Projetos Integrados
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Services & Differentials Banner -->
+            <div class="bg-stone-900/90 border border-stone-800 p-6 rounded-2xl shadow-inner my-2 reveal">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 text-xs sm:text-sm">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0 text-lg">
+                            <i class="fa-solid fa-compass-drafting"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-100 uppercase tracking-wide">Projetos Sob Medida</h4>
+                            <p class="text-stone-400 text-xs">Desenvolvimento exclusivo para seu espaço</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0 text-lg">
+                            <i class="fa-solid fa-tree"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-100 uppercase tracking-wide">Materiais Nobres</h4>
+                            <p class="text-stone-400 text-xs">MDFs premium & madeiras selecionadas</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-gold-500/10 border border-gold-500/30 flex items-center justify-center text-gold-400 shrink-0 text-lg">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-stone-100 uppercase tracking-wide">Acabamento Premium</h4>
+                            <p class="text-stone-400 text-xs">Ferragens com amortecimento & precisão</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ / Perguntas Frequentes Section -->
+            <div class="my-2 space-y-4 reveal">
+                <div class="flex items-center justify-between px-1">
+                    <span class="text-xs sm:text-sm uppercase tracking-widest text-gold-400 font-bold flex items-center gap-2">
+                        <i class="fa-solid fa-circle-question text-gold-500"></i> Perguntas Frequentes (FAQ)
+                    </span>
+                    <span class="text-xs text-stone-400">Atendimento Direto</span>
+                </div>
+
+                <div class="space-y-2.5 text-xs sm:text-sm">
+                    <!-- FAQ Item 1 -->
+                    <details class="group bg-stone-900/90 border border-stone-800 rounded-xl overflow-hidden transition-all duration-300">
+                        <summary class="flex justify-between items-center p-4 cursor-pointer font-semibold text-stone-200 hover:text-gold-400 select-none list-none">
+                            <span class="flex items-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-gold-400 text-base"></i>
+                                Como faço para encomendar meu móvel?
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-stone-500 group-open:rotate-180 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-4 pt-1 text-stone-300 border-t border-stone-800/60 leading-relaxed font-light">
+                            Toda encomenda e pedido de orçamento é feito diretamente pelo nosso <strong class="text-gold-400 font-semibold">WhatsApp (11 91190-2465)</strong>. Você nos envia a ideia, fotos do espaço ou medidas, e nós montamos seu projeto sob medida de forma rápida e prática!
+                        </div>
+                    </details>
+
+                    <!-- FAQ Item 2 -->
+                    <details class="group bg-stone-900/90 border border-stone-800 rounded-xl overflow-hidden transition-all duration-300">
+                        <summary class="flex justify-between items-center p-4 cursor-pointer font-semibold text-stone-200 hover:text-gold-400 select-none list-none">
+                            <span class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-location-dot text-gold-400 text-base"></i>
+                                Quais regiões são atendidas?
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-stone-500 group-open:rotate-180 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-4 pt-1 text-stone-300 border-t border-stone-800/60 leading-relaxed font-light">
+                            Atendemos as cidades de <strong class="text-stone-100 font-semibold">Vinhedo, Itatiba e toda a região</strong> com medição técnica no local, entrega cuidadosa e montagem especializada própria.
+                        </div>
+                    </details>
+
+                    <!-- FAQ Item 3 -->
+                    <details class="group bg-stone-900/90 border border-stone-800 rounded-xl overflow-hidden transition-all duration-300">
+                        <summary class="flex justify-between items-center p-4 cursor-pointer font-semibold text-stone-200 hover:text-gold-400 select-none list-none">
+                            <span class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-pen-ruler text-gold-400 text-base"></i>
+                                Vocês desenvolvem o projeto personalizado?
+                            </span>
+                            <i class="fa-solid fa-chevron-down text-stone-500 group-open:rotate-180 transition-transform duration-300"></i>
+                        </summary>
+                        <div class="p-4 pt-1 text-stone-300 border-t border-stone-800/60 leading-relaxed font-light">
+                            Sim! Cada ambiente é único. Planejamos desde salas de jantar e painéis ripados com LED até dormitórios e estofados exclusivos, adaptando materiais, cores e dimensões exatamente ao seu estilo.
+                        </div>
+                    </details>
+                </div>
+            </div>
+
+            <!-- Offer / Call to Action Box -->
+            <div class="bg-gradient-to-r from-gold-600 via-gold-500 to-gold-600 text-stone-950 p-6 rounded-2xl shadow-xl text-center my-3 relative overflow-hidden reveal">
+                <div class="relative z-10 space-y-2">
+                    <span class="text-xs font-black uppercase tracking-widest bg-stone-950/15 px-3 py-1 rounded-full inline-block">
+                        Atendimento Exclusivo
+                    </span>
+                    <h3 class="font-title text-2xl sm:text-3xl font-black uppercase tracking-wide">
+                        Solicite Seu Orçamento Sem Compromisso
+                    </h3>
+                    <p class="text-xs sm:text-sm font-medium text-stone-950/90 max-w-lg mx-auto">
+                        Transforme a sua casa com móveis projetados exatamente como você sempre sonhou.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Footer Contact Info -->
+            <div class="pt-6 border-t border-stone-800/80 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center sm:text-left text-sm text-stone-300 reveal">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/5511911902465" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center sm:justify-start gap-3.5 group hover:text-gold-400 transition">
+                    <div class="w-12 h-12 rounded-2xl bg-stone-900 border border-stone-700 flex items-center justify-center text-gold-400 shrink-0 shadow-md group-hover:border-gold-500 group-hover:bg-gold-500/10 transition">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-stone-400 uppercase tracking-wider font-semibold">WhatsApp</span>
+                        <span class="font-bold text-stone-100 text-base sm:text-lg group-hover:text-gold-400 transition">55 (11) 91190-2465</span>
+                    </div>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://instagram.com/dieego_teixeiraa" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-3.5 group hover:text-gold-400 transition">
+                    <div class="w-12 h-12 rounded-2xl bg-stone-900 border border-stone-700 flex items-center justify-center text-gold-400 shrink-0 shadow-md group-hover:border-gold-500 group-hover:bg-gold-500/10 transition">
+                        <i class="fa-brands fa-instagram text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-stone-400 uppercase tracking-wider font-semibold">Instagram</span>
+                        <span class="font-bold text-stone-100 text-base sm:text-lg group-hover:text-gold-400 transition">@dieego_teixeiraa</span>
+                    </div>
+                </a>
+
+                <!-- Location: Vinhedo SP -->
+                <div class="flex items-center justify-center sm:justify-end gap-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-stone-900 border border-stone-700 flex items-center justify-center text-gold-400 shrink-0 shadow-md">
+                        <i class="fa-solid fa-location-dot text-2xl"></i>
+                    </div>
+                    <div class="text-center sm:text-right">
+                        <span class="block text-xs text-stone-400 uppercase tracking-wider font-semibold">Atendimento</span>
+                        <span class="font-bold text-stone-100 text-base sm:text-lg">Vinhedo - SP e Região</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Decorative Gold Gradient Accent -->
+        <div class="h-2 bg-gradient-to-r from-gold-600 via-gold-400 to-gold-600"></div>
+    </div>
+
+    <!-- JavaScript for Scroll Animations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        // Optionally unobserve after animating once
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            reveals.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
